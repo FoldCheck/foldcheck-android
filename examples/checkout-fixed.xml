@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hierarchy rotation="0">
+  <node package="com.example.store" class="android.widget.FrameLayout" bounds="[0,0][640,1200]">
+    <node package="com.example.store" class="android.widget.Button"
+          resource-id="com.example.store:id/checkout" text="Checkout"
+          enabled="true" clickable="true" bounds="[48,840][288,956]"/>
+  </node>
+</hierarchy>
