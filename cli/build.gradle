@@ -1,0 +1,7 @@
+plugins { id 'application' }
+application { mainClass = 'com.foldcheck.cli.Main'; applicationName = 'foldcheck-app' }
+dependencies {
+    implementation project(':core')
+    implementation 'com.google.code.gson:gson:2.11.0'
+    testImplementation 'junit:junit:4.13.2'
+}
