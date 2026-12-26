@@ -1,0 +1,3 @@
+rootProject.name = 'foldcheck-android'
+include ':core', ':cli'
+dependencyResolutionManagement { repositories { mavenCentral() } }
